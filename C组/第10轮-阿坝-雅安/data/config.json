@@ -1,0 +1,64 @@
+{
+  "root": "E:/cc_data/C组/第10轮-阿坝-雅安=0",
+  "team_names": {
+    "1": "",
+    "2": ""
+  },
+  "shot_clips": {
+    "_hint": [
+      "offset_seconds = video time - shot time within the same half, so it can be negative."
+    ],
+    "events_dir": "input/events",
+    "videos_dir": "input/videos",
+    "shots_dir": "input/shots",
+    "first_half": {
+      "offset_seconds": ""
+    },
+    "second_half": {
+      "offset_seconds": ""
+    },
+    "clip_seconds": 5.0,
+    "output_dir": "output/shot_clips"
+  },
+  "formation": {
+    "_hint": [
+      "Per-match lineups for the formation figure: team id -> {player id: role}.",
+      "Roles: GK, LB, CB, RB, LCB, RCB, LWD, RWD, CDM, LDM, RDM, CM, LCM, RCM, CAM, LM, RM, LW, RW, SF, CF, LF, RF (LWB/RWB, DM, AM, SS/ST are accepted too).",
+      "Players sharing a role are spread from edge to edge across its band; the first listed is nearest the top (the team's left flank)."
+    ],
+    "1": {},
+    "2": {}
+  },
+  "language": 1,
+  "_language_hint": [
+    "Report and figure language: 0 = English, 1 = Chinese (中文).",
+    "Figures are redrawn by scripts/generate_passing_network.py, so rerun it after changing this."
+  ],
+  "report": {
+    "_hint": [
+      "match_time is printed on the report cover above the score, e.g. \"2026-11-27 19:35\".",
+      "Leave it empty to print an em dash there."
+    ],
+    "match_time": "2027年2月27日 14: 30"
+  },
+  "xthreat": {
+    "pitch_tiles": {
+      "x": 16,
+      "y": 12
+    },
+    "epochs": 5
+  },
+  "passing_network": {
+    "events_dir": "events",
+    "target_period": [],
+    "output_dir": "../output/passing_network",
+    "visualization": {
+      "figsize": [
+        20.0,
+        13.2
+      ],
+      "dpi": 300,
+      "show_labels": true
+    }
+  }
+}

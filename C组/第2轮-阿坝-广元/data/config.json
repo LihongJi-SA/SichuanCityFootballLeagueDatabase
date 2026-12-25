@@ -1,0 +1,122 @@
+{
+  "root": "E:/cc_data/C组/第2轮-阿坝-广元=1",
+
+  "team_names": {
+    "1": "阿坝",
+    "2": "广元"
+  },
+
+  "shot_clips": {
+    "_hint": [
+      "offset_seconds = video time - shot time within the same half, so it can be negative."
+    ],
+    "events_dir": "input/events",
+    "videos_dir": "input/videos",
+    "shots_dir": "input/shots",
+    "first_half": {
+      "offset_seconds": 3.0
+    },
+    "second_half": {
+      "offset_seconds": -12.0
+    },
+    "clip_seconds": 5.0,
+    "output_dir": "output/shot_clips"
+  },
+
+  "formation": {
+    "_hint": [
+      "Per-match lineups for the formation figure: team id -> {player id: role}.",
+      "Roles: GK, LB, CB, RB, LCB, RCB, LWD, RWD, CDM, LDM, RDM, CM, LCM, RCM, CAM, LM, RM, LW, RW, SF, CF, LF, RF (LWB/RWB, DM, AM, SS/ST are accepted too).",
+      "Players sharing a role are spread from edge to edge across its band; the first listed is nearest the top (the team's left flank)."
+    ],
+    "1": {
+      "30": "GK",
+      "76": "LB",
+      "28": "LCB",
+      "99": "RCB",
+      "15": "RB",
+      "12": "LDM",
+      "11": "RDM",
+      "10": "CAM",
+      "47": "LM",
+      "66": "ST",
+      "77": "RM"
+    },
+    "2": {
+      "1":"GK",
+      "26":"RB",
+      "16":"CB",
+      "63":"LB",
+      "31":"LDM",
+      "24":"RDM",
+      "91":"LM",
+      "11":"LCM",
+      "7":"RCM",
+      "13":"RM",
+      "79":"ST"
+    }
+  },
+  
+  
+  "language": 1,
+  "_language_hint": [
+    "Report and figure language: 0 = English, 1 = Chinese (中文).",
+    "Figures are redrawn by scripts/generate_passing_network.py, so rerun it after changing this."
+  ],
+
+  "report": {
+    "_hint": [
+      "match_time is printed on the report cover above the score, e.g. \"2026-11-27 19:35\".",
+      "Leave it empty to print an em dash there."
+    ],
+    "match_time": "2026年12月7日 14: 30"
+  },  
+
+  "xthreat": {
+    "pitch_tiles": {
+      "x": 16,
+      "y": 12
+    },
+    "epochs": 5
+  },
+
+  "passing_network": {
+    "events_dir": "events",
+    "target_period": [
+      {
+        "team2": {
+          "start": 0.0,
+          "end": 45.0
+        }
+      },
+
+      {
+        "team2": {
+          "start": 45.0,
+          "end": 69.1
+        }
+      },
+      {
+        "team2": {
+          "start": 74.0,
+          "end": 94.16
+        }
+      },
+      {
+        "team1": {
+          "start": 0.0,
+          "end": 74.00
+        }
+      }      
+    ],
+    "output_dir": "../output/passing_network",
+    "visualization": {
+      "figsize": [
+        20.0,
+        13.2
+      ],
+      "dpi": 300,
+      "show_labels": true
+    }
+  }
+}

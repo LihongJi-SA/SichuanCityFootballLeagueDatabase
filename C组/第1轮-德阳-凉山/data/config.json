@@ -1,0 +1,152 @@
+{
+  "language": 1,
+  "_language_hint": [
+    "Report and figure language: 0 = English, 1 = Chinese (中文).",
+    "Figures are redrawn by scripts/generate_passing_network.py, so rerun it after changing this."
+  ],
+  "xthreat": {
+    "pitch_tiles": {
+      "x": 16,
+      "y": 12
+    },
+    "epochs": 5
+  },
+  "team_names": {
+    "1": "德阳",
+    "2": "凉山"
+  },
+  "formation": {
+    "_hint": [
+      "Per-match lineups for the formation figure: team id -> {player id: role}.",
+      "Roles: GK, LB, CB, RB, LCB, RCB, LWD, RWD, CDM, LDM, RDM, CM, LCM, RCM, CAM, LM, RM, LW, RW, SF, CF, LF, RF (LWB/RWB, DM, AM, SS/ST are accepted too).",
+      "Players sharing a role are spread from edge to edge across its band; the first listed is nearest the top (the team's left flank)."
+    ],
+    "1": {
+      "1": "GK",
+      "35": "LWB",
+      "11": "LCB",
+      "98": "RCB",
+      "55": "RWB",
+      "16": "LDM",
+      "61": "RDM",
+      "10": "CAM",
+      "88": "LW",
+      "18": "CF",
+      "37": "RW"
+    },
+    "2": {
+      "1":"GK",
+      "55":"RB",
+      "4":"RCB",
+      "5":"LCB",
+      "77":"LB",
+      "78":"LM",
+      "86":"LCM",
+      "20":"RCM",
+      "8":"RM",
+      "98":"LF",
+      "26":"RF"
+    }
+  },
+  "report": {
+    "_hint": [
+      "match_time is printed on the report cover above the score, e.g. \"2026-11-27 19:35\".",
+      "Leave it empty to print an em dash there."
+    ],
+    "match_time": "2026年11月21日 19: 35"
+  },
+  "shot_clips": {
+    "_hint": [
+      "offset_seconds = video time - shot time within the same half, so it can be negative."
+    ],
+    "events_dir": "input/events",
+    "videos_dir": "input/videos",
+    "shots_dir": "input/shots",
+    "first_half": {
+      "offset_seconds": 6.0
+    },
+    "second_half": {
+      "offset_seconds": -6.0
+    },
+    "clip_seconds": 5.0,
+    "output_dir": "output/shot_clips"
+  },
+  "passing_network": {
+    "events_dir": "events",
+    "target_period": [
+      {
+        "team1": {
+          "start": 0.0,
+          "end": 63.1
+        }
+      },
+
+      {
+        "team1": {
+          "start": 63.3,
+          "end": 81.3
+        }
+      },
+
+      {
+        "team1": {
+          "start": 81.5,
+          "end": 86.35
+        }
+      },
+
+      {
+        "team1": {
+          "start": 86.37,
+          "end": 91.49
+        }
+      },
+
+      {
+        "team1": {
+          "start": 91.51,
+          "end": 100.00
+        }
+      },
+
+
+      {
+        "team2": {
+          "start": 0.0,
+          "end": 45.0
+        }
+      },
+      
+      {
+        "team2": {
+          "start": 45.01,
+          "end": 70.58
+        }
+      },
+
+      {
+        "team2": {
+          "start": 70.60,
+          "end": 82.23
+        }
+      },
+
+      {
+        "team2": {
+          "start": 82.25,
+          "end": 100.0
+        }
+      }
+      
+    ],
+    "output_dir": "../output/passing_network",
+    "visualization": {
+      "figsize": [
+        20.0,
+        13.2
+      ],
+      "dpi": 300,
+      "show_labels": true
+    }
+  }
+}
